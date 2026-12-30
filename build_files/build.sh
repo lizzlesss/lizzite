@@ -9,6 +9,7 @@ dnf -y remove \
     framework-system \
     intel-lpmd \
     lutris \
+    nvtop \
     scx-scheds
 
 dnf -y install \
