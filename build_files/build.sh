@@ -9,12 +9,7 @@ dnf -y remove \
     framework-system \
     intel-lpmd \
     lutris \
-    scx-scheds \
-    scx-tools
+    scx-scheds
 
-dnf copr enable -y sirlucjan/scx-scheds-cargo
-
-dnf install -y \
-    scx-scheds-git
-
-dnf copr disable -y sirlucjan/scx-scheds-cargo
+dnf -y install \
+    scx-scheds-nightly
