@@ -2,6 +2,11 @@
 
 set -ouex pipefail
 
+cp -avf "/ctx/system_files"/. /
+
+dnf config-manager enable \
+    terra
+
 dnf -y remove \
     bazaar \
     fw-ectool \
@@ -14,3 +19,6 @@ dnf -y remove \
 
 dnf -y install \
     scx-scheds-nightly
+
+systemctl disable avahi-daemon.socket
+systemctl disable avahi-daemon.service
