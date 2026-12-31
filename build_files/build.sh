@@ -2,7 +2,7 @@
 
 set -ouex pipefail
 
-cp -avf "/ctx/system_files"/ /
+cp -avf "/system_files"/. /
 
 dnf config-manager enable \
     terra
@@ -14,10 +14,9 @@ dnf -y remove \
     framework-system \
     intel-lpmd \
     lutris \
-    nvtop \
-    scx-scheds
+    nvtop
 
-dnf -y install \
+dnf -y install --allowerasing \
     scx-scheds-nightly
 
 systemctl disable avahi-daemon.socket
